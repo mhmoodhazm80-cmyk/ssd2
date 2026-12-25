@@ -1,0 +1,8 @@
+Package: genius-ssd-lab
+Version: 2.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Depends: libgtk-3-0, smartmontools, hdparm, nvme-cli, gdisk, parted, ntfs-3g
+Maintainer: Genius Lab (Eng. Ahmed Sherif) <genius-lab@local>
+Description: Genius SSD & Battery Lab v2.0 — native C + GTK3 diagnostic, 1134-script repair matrix, fast 16MB rewrite & battery tools.

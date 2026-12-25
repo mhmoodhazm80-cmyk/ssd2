@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Genius SSD & Battery Lab
+Name[ar]=جينس — مختبر الهاردات والبطاريات
+Comment=Native C SSD/HDD Repair, 1134 Scripts, Data Recovery & Battery Lab
+Exec=pkexec /usr/bin/genius-ssd-lab
+Icon=genius-ssd-lab
+Terminal=false
+Type=Application
+Categories=System;Utility;HardwareSettings;
